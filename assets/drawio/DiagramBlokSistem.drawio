@@ -1,0 +1,84 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="DiagramBlokSistem" name="DiagramBlokSistem">
+    <mxGraphModel dx="1432" dy="965" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=30;fontColor=#000000;fontStyle=1;strokeColor=none;fillColor=none;fontFamily=Times New Roman;" value="Diagram Blok Sistem Self-Balancing Robot Kelompok 16" vertex="1">
+          <mxGeometry height="36" width="1400" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=14;fontColor=#57606a;fontStyle=0;strokeColor=none;fillColor=none;fontFamily=Times New Roman;" value="Merah dan oranye: jalur daya. Biru dan hijau: sinyal dan data. Putus-putus: nirkabel. Semua GND disatukan (common ground)." vertex="1">
+          <mxGeometry height="24" width="1400" x="40" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F6FD6;strokeColor=#1f2328;fontColor=#ffffff;fontSize=14;arcSize=12;fontFamily=Times New Roman;" value="&lt;b&gt;Baterai 2S&lt;/b&gt;&lt;br&gt;2 x 18650 seri, 7,4 V" vertex="1">
+          <mxGeometry height="80" width="190" x="40" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E4FA8;strokeColor=#1f2328;fontColor=#ffffff;fontSize=14;arcSize=12;fontFamily=Times New Roman;" value="&lt;b&gt;BMS 2S&lt;/b&gt;&lt;br&gt;proteksi sel" vertex="1">
+          <mxGeometry height="80" width="190" x="40" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#343A40;strokeColor=#1f2328;fontColor=#ffffff;fontSize=14;arcSize=12;fontFamily=Times New Roman;" value="&lt;b&gt;Saklar ON/OFF&lt;/b&gt;&lt;br&gt;KCD1" vertex="1">
+          <mxGeometry height="80" width="190" x="40" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C0392B;strokeColor=#1f2328;fontColor=#ffffff;fontSize=14;arcSize=12;fontFamily=Times New Roman;" value="&lt;b&gt;L298N&lt;/b&gt;&lt;br&gt;H-bridge ganda&lt;br&gt;logika 5 V internal" vertex="1">
+          <mxGeometry height="130" width="230" x="420" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E9C;strokeColor=#1f2328;fontColor=#ffffff;fontSize=14;arcSize=12;fontFamily=Times New Roman;" value="&lt;b&gt;LM2596&lt;/b&gt;&lt;br&gt;step-down 5,0 V" vertex="1">
+          <mxGeometry height="90" width="230" x="420" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E1E1E;strokeColor=#1f2328;fontColor=#ffffff;fontSize=14;arcSize=12;fontFamily=Times New Roman;" value="&lt;b&gt;ESP32 DevKit V1&lt;/b&gt;&lt;br&gt;PID kaskade 200 Hz&lt;br&gt;WiFi AP dan web server" vertex="1">
+          <mxGeometry height="220" width="260" x="800" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1B4F72;strokeColor=#1f2328;fontColor=#ffffff;fontSize=14;arcSize=12;fontFamily=Times New Roman;" value="&lt;b&gt;MPU6500&lt;/b&gt;&lt;br&gt;accelerometer dan gyroscope" vertex="1">
+          <mxGeometry height="90" width="230" x="1200" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2C230;strokeColor=#1f2328;fontColor=#1f2328;fontSize=14;arcSize=12;fontFamily=Times New Roman;" value="&lt;b&gt;Motor TT kiri&lt;/b&gt;&lt;br&gt;gearbox 1:48" vertex="1">
+          <mxGeometry height="80" width="190" x="330" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2C230;strokeColor=#1f2328;fontColor=#1f2328;fontSize=14;arcSize=12;fontFamily=Times New Roman;" value="&lt;b&gt;Motor TT kanan&lt;/b&gt;&lt;br&gt;gearbox 1:48" vertex="1">
+          <mxGeometry height="80" width="190" x="560" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6F42C1;strokeColor=#1f2328;fontColor=#ffffff;fontSize=14;arcSize=12;fontFamily=Times New Roman;" value="&lt;b&gt;HP (browser)&lt;/b&gt;&lt;br&gt;joystick, tuning, grafik" vertex="1">
+          <mxGeometry height="100" width="230" x="1200" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" edge="1" parent="1" source="c5" style="html=1;strokeColor=#E03131;strokeWidth=2;fontColor=#E03131;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;fontFamily=Times New Roman;" target="c6" value="B-, BM, B+">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" edge="1" parent="1" source="c6" style="html=1;strokeColor=#E03131;strokeWidth=2;fontColor=#E03131;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;fontFamily=Times New Roman;" target="c7" value="P+, P-">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" edge="1" parent="1" source="c7" style="html=1;strokeColor=#E03131;strokeWidth=2;fontColor=#E03131;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="c8" value="VBAT 6,0 sampai 8,4 V">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" edge="1" parent="1" source="c7" style="html=1;strokeColor=#E03131;strokeWidth=2;fontColor=#E03131;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="c9" value="VBAT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" edge="1" parent="1" source="c9" style="html=1;strokeColor=#F08C00;strokeWidth=2;fontColor=#F08C00;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.3;entryY=1;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="c10" value="5,0 V ke VIN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" edge="1" parent="1" source="c8" style="html=1;strokeColor=#F2C230;strokeWidth=2;fontColor=#F2C230;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="c12" value="OUT1, OUT2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" edge="1" parent="1" source="c8" style="html=1;strokeColor=#F2C230;strokeWidth=2;fontColor=#F2C230;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="c13" value="OUT3, OUT4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" edge="1" parent="1" source="c10" style="html=1;strokeColor=#1971C2;strokeWidth=2;fontColor=#1971C2;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;exitX=0;exitY=0.4;exitDx=0;exitDy=0;entryX=1;entryY=0.4;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="c8" value="PWM ENA D25, ENB D13">
+          <mxGeometry relative="1" x="0.0964" y="-22" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c23" edge="1" parent="1" source="c10" style="html=1;strokeColor=#1971C2;strokeWidth=2;fontColor=#1971C2;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="c8" value="arah IN1 sampai IN4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" edge="1" parent="1" source="c10" style="html=1;strokeColor=#2F9E44;strokeWidth=2;fontColor=#2F9E44;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;startArrow=block;startFill=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="c11" value="I2C 400 kHz&lt;br&gt;(D21, D22)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" edge="1" parent="1" source="c10" style="html=1;strokeColor=#F08C00;strokeWidth=2;fontColor=#F08C00;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;exitX=0.85;exitY=0;exitDx=0;exitDy=0;entryX=0.2;entryY=1;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="c11" value="3,3 V">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" edge="1" parent="1" source="c10" style="html=1;strokeColor=#6F42C1;strokeWidth=2;fontColor=#6F42C1;fontSize=14;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;startArrow=block;startFill=1;dashed=1;exitX=1;exitY=0.85;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="c14" value="WiFi 2,4 GHz">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
