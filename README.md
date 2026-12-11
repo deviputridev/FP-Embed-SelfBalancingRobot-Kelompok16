@@ -164,7 +164,7 @@ Harga di bawah ini merupakan **estimasi harga pasar daring**. Kolom harga wajib 
 | 17 | Kabel jumper dupont | 26 AWG | 1 set | 10.000 | 10.000 |
 | 18 | Filamen PLA | Chassis tiga tingkat dan dua bracket motor, sekitar 120 g | 1 | 30.000 | 30.000 |
 | 19 | Perlengkapan pemasangan | Double tape busa, cable tie, klip kabel, busa peredam | 1 set | 10.000 | 10.000 |
-| | **Total Pengeluaran** | | | | **348.000** |
+| | **Total Pengeluaran** | | | | **229.000** |
 
 ### 3.4 Estimasi Massa dan Titik Berat
 
