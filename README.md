@@ -2,7 +2,7 @@
 
 # Self-Balancing Robot Berbasis ESP32 dengan Kendali PID Kaskade dan Remote Control Melalui HP
 
-**Laporan Final Project Praktikum Sistem Tertanam (EMBED)**
+**Laporan Final Project Praktikum Sistem Tertanam (Embedded System)**
 **Kelompok 16**
 
 <a href="assets/TeaserProyek.mp4"><img src="assets/TeaserProyek.gif" alt="Teaser proyek Self-Balancing Robot Kelompok 16" width="760"></a>
@@ -54,7 +54,7 @@ FP-Embed-SelfBalancingRobot-Kelompok16/
 | Keterangan | Isi |
 |---|---|
 | Judul proyek | Self-Balancing Robot Berbasis ESP32 dengan Kendali PID Kaskade dan Remote Control Melalui HP |
-| Mata kuliah | Praktikum Sistem Tertanam (EMBED) |
+| Mata kuliah | Praktikum Sistem Tertanam (Embedded System) |
 | Nomor kelompok | 16 |
 | Repository | FP-Embed-SelfBalancingRobot-Kelompok16 |
 
