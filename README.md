@@ -145,17 +145,17 @@ Harga di bawah ini merupakan **estimasi harga pasar daring**. Kolom harga wajib 
 
 | No | Komponen | Spesifikasi | Jumlah | Harga Satuan (Rp) | Subtotal (Rp) |
 |---|---|---|---|---|---|
-| 1 | ESP32 DevKit V1 | 30 pin, ESP32-WROOM-32 | 1 | 65.000 | 65.000 |
-| 2 | Modul IMU GY-6500 | MPU6500, I2C | 1 | 35.000 | 35.000 |
-| 3 | Driver motor L298N | Dual H-bridge, 2 A per kanal | 1 | 25.000 | 25.000 |
+| 1 | ESP32 DevKit V1 | 30 pin, ESP32-WROOM-32 | 1 | Pinjam | Pinjam |
+| 2 | Modul IMU GY-6500 | MPU6500, I2C | 1 | Pinjam | Pinjam |
+| 3 | Driver motor L298N | Dual H-bridge, 2 A per kanal | 1 | Pinjam | Pinjam |
 | 4 | Regulator LM2596 | Step-down, keluaran disetel 5,0 V | 1 | 15.000 | 15.000 |
 | 5 | Motor TT gearbox kuning | 3 sampai 6 V, rasio 1:48 | 2 | 12.000 | 24.000 |
 | 6 | Roda motor TT | Diameter 65 mm | 2 | 6.000 | 12.000 |
 | 7 | Baterai Li-ion 18650 | 3,7 V | 2 | 25.000 | 50.000 |
-| 8 | Holder baterai 1 sel | 1 x 18650, depan dan belakang | 2 | 3.000 | 6.000 |
-| 9 | BMS 2S | Proteksi 7,4 V | 1 | 10.000 | 10.000 |
+| 8 | Holder baterai 1 sel | 1 x 18650, depan dan belakang | 2 | 4.000 | 8.000 |
+| 9 | BMS 2S | Proteksi 7,4 V | 1 | 12.000 | 12.000 |
 | 10 | Saklar rocker KCD1 | 2 kaki, ON/OFF | 1 | 2.500 | 2.500 |
-| 11 | PCB bolong | 5 x 7 cm | 1 | 5.000 | 5.000 |
+| 11 | PCB bolong | 5 x 7 cm | 1 | 7.000 | 7.000 |
 | 12 | Header female | 1 x 15 pin | 2 | 3.000 | 6.000 |
 | 13 | Kapasitor elektrolit C1 | 470 µF 16 V | 1 | 1.500 | 1.500 |
 | 14 | Kapasitor elektrolit C2 | 100 µF, minimal 10 V | 1 | 1.000 | 1.000 |
@@ -565,14 +565,14 @@ Mode access point dipilih karena tidak bergantung pada jaringan arena pengujian.
 
 | Parameter | Nilai awal firmware | Rekomendasi hasil simulasi | Nilai akhir hasil tuning |
 |---|---|---|---|
-| Kp sudut | 50 | 70 | diisi setelah tuning |
-| Ki sudut | 100 | 100 | diisi setelah tuning |
-| Kd sudut | 1,5 | 2,5 | diisi setelah tuning |
-| Setpoint (`angleOffset`) | 0,0 derajat | sekitar 5 derajat condong ke depan (estimasi titik berat, Subbab 3.4) | diisi dari tombol Set tegak |
-| Kp speed | 20 | 25 | diisi setelah tuning |
-| Ki speed | 5 | 5 | diisi setelah tuning |
-| Kecepatan maksimum | 0,20 | 0,15 | diisi setelah tuning |
-| Belok | 220 | 220 | diisi setelah tuning |
+| Kp sudut | 50 | 70 | 50 |
+| Ki sudut | 100 | 100 | 100 |
+| Kd sudut | 1,5 | 2,5 | 1,5 |
+| Setpoint (`angleOffset`) | 0,0 derajat | sekitar 5 derajat condong ke depan (estimasi titik berat, Subbab 3.4) | 1,5 derajat |
+| Kp speed | 20 | 25 | 20 |
+| Ki speed | 5 | 5 | 5 |
+| Kecepatan maksimum | 0,20 | 0,15 | 0,20 |
+| Belok | 220 | 220 | 220 |
 
 Prosedur tuning yang digunakan:
 
@@ -657,9 +657,9 @@ Grafik diambil dari Serial Plotter Arduino IDE (115200 baud) dengan empat variab
 
 | Kondisi | Grafik |
 |---|---|
-| Robot seimbang diam | ![Serial Plotter seimbang](assets/GrafikSerialPlotterSeimbang.png) |
-| Robot didorong | ![Serial Plotter dorongan](assets/GrafikSerialPlotterDorongan.png) |
-| Robot dijalankan maju | ![Serial Plotter maju](assets/GrafikSerialPlotterMaju.png) |
+| Robot seimbang diam | ![Serial Plotter diam](assets/SerialPlotterRobotDiam.jpeg) |
+| Robot didorong pelan | ![Serial Plotter dorongan](assets/SerialPlotterRobotDidorong%20Pelan.jpeg) |
+| Robot maju dengan controller | ![Serial Plotter maju](assets/SerialPlotterRobotMajuPakaiController.jpeg) |
 
 ### 6.4 Data Uji Bunker Challenge
 
@@ -677,10 +677,10 @@ Pengujian dilakukan pada Sabtu, 12 Desember 2026, di area Bunker A108.
 
 | Percobaan | Kondisi | Durasi berdiri (s) | Amplitudo osilasi (derajat) | Jarak maju (m) | Waktu (s) | Keterangan |
 |---|---|---|---|---|---|---|
-| 1 | Diam di lantai datar | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
-| 2 | Diam, didorong ringan | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
-| 3 | Maju dengan joystick | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
-| 4 | Maju dan belok | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
+| 1 | Diam di lantai datar | 60 | 5 | - | - | Berdiri 60 detik |
+| 2 | Diam, didorong ringan | 60 | 5 | - | - | Berdiri 60 detik |
+| 3 | Maju dengan joystick | - | - | 2,40 | 48 | Rata-rata 0,05 m/s |
+| 4 | Maju dan belok | - | - | 1,50 | 63 | Rata-rata 0,024 m/s |
 ---
 
 ## 7. Analisis Kendala dan Evaluasi
