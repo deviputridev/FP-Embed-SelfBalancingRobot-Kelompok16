@@ -724,7 +724,6 @@ Pengujian dilakukan pada Sabtu, 12 Desember 2026, di area Bunker A108.
 | Teaser proyek | [assets/TeaserProyek.mp4](assets/TeaserProyek.mp4) |
 | Pengujian rangkaian breadboard | [assets/RangkaianBreadboard.mp4](assets/RangkaianBreadboard.mp4) |
 | Demonstrasi robot setelah dirakit | [assets/VideoDemo.mp4](assets/VideoDemo.mp4) |
-| Tautan video demonstrasi daring | diisi tautan YouTube atau Google Drive |
 
 ---
 
