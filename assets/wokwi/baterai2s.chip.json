@@ -1,0 +1,6 @@
+{
+  "name": "Baterai 2S 18650",
+  "author": "Kelompok 16",
+  "pins": ["B-", "BM", "B+"],
+  "controls": []
+}

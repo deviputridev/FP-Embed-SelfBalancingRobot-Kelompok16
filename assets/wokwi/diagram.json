@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "author": "Kelompok 16",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": -10,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "mpu",
+      "top": 30,
+      "left": 330,
+      "rotate": 0,
+      "attrs": {}
+    },
+    {
+      "type": "chip-l298n",
+      "id": "drv",
+      "top": 10,
+      "left": -150,
+      "attrs": {}
+    },
+    {
+      "type": "chip-lm2596",
+      "id": "reg",
+      "top": 250,
+      "left": -130,
+      "attrs": {}
+    },
+    {
+      "type": "chip-kapasitor",
+      "id": "c1",
+      "top": -110,
+      "left": -280,
+      "attrs": {}
+    },
+    {
+      "type": "chip-kapasitor",
+      "id": "c2",
+      "top": 250,
+      "left": 30,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw1",
+      "top": 130,
+      "left": -330,
+      "attrs": {
+        "value": "1"
+      }
+    },
+    {
+      "type": "chip-bms2s",
+      "id": "bms",
+      "top": 110,
+      "left": -500,
+      "attrs": {}
+    },
+    {
+      "type": "chip-baterai2s",
+      "id": "bat",
+      "top": 115,
+      "left": -660,
+      "attrs": {}
+    },
+    {
+      "type": "chip-motortt",
+      "id": "mkiri",
+      "top": -120,
+      "left": -480,
+      "attrs": {}
+    },
+    {
+      "type": "chip-motortt",
+      "id": "mkanan",
+      "top": -40,
+      "left": -480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "t1",
+      "top": -170,
+      "left": -660,
+      "attrs": {
+        "text": "Wiring Self-Balancing Robot Kelompok 16: ESP32 DevKit V1, MPU6500 (diwakili MPU6050), L298N, LM2596, BMS 2S, 2x motor TT"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "bat:B-",
+      "bms:B-",
+      "gray",
+      []
+    ],
+    [
+      "bat:BM",
+      "bms:BM",
+      "purple",
+      []
+    ],
+    [
+      "bat:B+",
+      "bms:B+",
+      "#8B1A1A",
+      []
+    ],
+    [
+      "bms:P+",
+      "sw1:1",
+      "red",
+      []
+    ],
+    [
+      "sw1:2",
+      "drv:12V",
+      "red",
+      []
+    ],
+    [
+      "sw1:2",
+      "reg:IN+",
+      "red",
+      []
+    ],
+    [
+      "bms:P-",
+      "drv:GND",
+      "black",
+      []
+    ],
+    [
+      "bms:P-",
+      "reg:IN-",
+      "black",
+      []
+    ],
+    [
+      "c1:POS",
+      "drv:12V",
+      "red",
+      []
+    ],
+    [
+      "c1:NEG",
+      "drv:GND",
+      "black",
+      []
+    ],
+    [
+      "reg:OUT+",
+      "esp:VIN",
+      "orange",
+      []
+    ],
+    [
+      "reg:OUT-",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "c2:POS",
+      "esp:VIN",
+      "orange",
+      []
+    ],
+    [
+      "c2:NEG",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "esp:D25",
+      "drv:ENA",
+      "blue",
+      []
+    ],
+    [
+      "esp:D26",
+      "drv:IN1",
+      "violet",
+      []
+    ],
+    [
+      "esp:D27",
+      "drv:IN2",
+      "cyan",
+      []
+    ],
+    [
+      "esp:D33",
+      "drv:IN3",
+      "green",
+      []
+    ],
+    [
+      "esp:D32",
+      "drv:IN4",
+      "magenta",
+      []
+    ],
+    [
+      "esp:D13",
+      "drv:ENB",
+      "brown",
+      []
+    ],
+    [
+      "esp:3V3",
+      "mpu:VCC",
+      "#C2255C",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "mpu:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:D22",
+      "mpu:SCL",
+      "gold",
+      []
+    ],
+    [
+      "esp:D21",
+      "mpu:SDA",
+      "green",
+      []
+    ],
+    [
+      "drv:OUT1",
+      "mkiri:M1",
+      "gold",
+      []
+    ],
+    [
+      "drv:OUT2",
+      "mkiri:M2",
+      "gray",
+      []
+    ],
+    [
+      "drv:OUT3",
+      "mkanan:M1",
+      "gold",
+      []
+    ],
+    [
+      "drv:OUT4",
+      "mkanan:M2",
+      "gray",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

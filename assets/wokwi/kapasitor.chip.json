@@ -1,0 +1,6 @@
+{
+  "name": "Kapasitor",
+  "author": "Kelompok 16",
+  "pins": ["POS", "NEG"],
+  "controls": []
+}

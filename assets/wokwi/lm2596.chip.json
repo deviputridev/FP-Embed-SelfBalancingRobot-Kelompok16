@@ -1,0 +1,6 @@
+{
+  "name": "LM2596 5V",
+  "author": "Kelompok 16",
+  "pins": ["IN+", "IN-", "OUT-", "OUT+"],
+  "controls": []
+}

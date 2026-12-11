@@ -1,0 +1,6 @@
+{
+  "name": "BMS 2S",
+  "author": "Kelompok 16",
+  "pins": ["B-", "BM", "B+", "P-", "P+", ""],
+  "controls": []
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-Balancing Robot Kelompok 16</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#f2c230;--blue:#58a6ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:var(--blue)}
+.hero{position:relative;height:min(78vh,720px);overflow:hidden;border-bottom:1px solid var(--line)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,17,23,0) 55%,rgba(13,17,23,.95))}
+.hero .cap{position:absolute;left:5vw;bottom:5vh;right:5vw}
+.hero .cap h1{margin:0;font-size:clamp(26px,4vw,46px);line-height:1.15}
+.hero .cap p{margin:.4em 0 0;color:#c9d1d9;font-size:clamp(14px,1.6vw,18px)}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 80px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:6px 0 30px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card b{display:block;font-size:24px;color:var(--accent)}
+.card span{font-size:13px;color:var(--muted)}
+h2.sec{font-size:22px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.vids figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vids video{width:100%;display:block;background:#000;aspect-ratio:16/9}
+.vids img{width:100%;display:block;background:#fff}
+.vids figcaption{padding:10px 14px;font-size:14px;color:var(--muted)}
+.report{display:grid;grid-template-columns:260px 1fr;gap:28px;margin-top:10px}
+.toc{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13.5px}
+.toc a{display:block;color:var(--muted);text-decoration:none;padding:3px 0}
+.toc a.l3{padding-left:12px;font-size:12.5px}
+.toc a.on{color:var(--accent)}
+#md{min-width:0}
+#md img{max-width:100%;border-radius:8px;background:#fff}
+#md table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0 18px;display:block;overflow-x:auto}
+#md th,#md td{border:1px solid var(--line);padding:6px 9px;vertical-align:top}
+#md th{background:#1c2128}
+#md pre{background:#161b22;border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto}
+#md code{background:#1c2128;padding:1px 5px;border-radius:4px;font-size:90%}
+#md pre code{background:none;padding:0}
+#md details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:12px 0}
+#md summary{cursor:pointer}
+#md .mermaid{background:#fff;border-radius:10px;padding:12px;margin:10px 0;text-align:center}
+#md h1{font-size:28px}#md h2{border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:40px}
+#md div[align=center] img{background:none}
+.note{color:var(--muted);font-size:13px}
+@media(max-width:860px){.report{grid-template-columns:1fr}.toc{position:static;max-height:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <video src="assets/TeaserProyek.mp4" autoplay muted loop playsinline></video>
+  <div class="shade"></div>
+  <div class="cap">
+    <h1>Self-Balancing Robot Kelompok 16</h1>
+    <p>Final Project Praktikum Sistem Tertanam. ESP32, MPU6500, L298N, motor TT gearbox, kendali PID kaskade 200 Hz, remote control melalui HP.</p>
+  </div>
+</header>
+<main class="wrap">
+  <div class="cards">
+    <div class="card"><b>190 mm</b><span>Lebar total (batas 200 mm)</span></div>
+    <div class="card"><b>160 mm</b><span>Tinggi total (batas 300 mm)</span></div>
+    <div class="card"><b>200 Hz</b><span>Frekuensi loop sudut</span></div>
+    <div class="card"><b>0,99</b><span>Koefisien complementary filter</span></div>
+    <div class="card"><b>2S 7,4 V</b><span>Baterai 18650 dengan BMS</span></div>
+  </div>
+
+  <h2 class="sec" id="diagram">Arsitektur dan Penempatan Komponen</h2>
+  <div class="vids">
+    <figure><img src="assets/DiagramBlokSistem.png" alt="Diagram blok sistem" onerror="this.parentNode.remove()"><figcaption>Diagram blok sistem</figcaption></figure>
+    <figure><img src="assets/DiagramPenempatanKomponen.png" alt="Penempatan komponen" onerror="this.parentNode.remove()"><figcaption>Penempatan komponen per tingkat (tampak samping)</figcaption></figure>
+    <figure><img src="assets/DiagramWiringLengkap.png" alt="Wiring lengkap" onerror="this.parentNode.remove()"><figcaption>Wiring diagram lengkap</figcaption></figure>
+  </div>
+
+  <h2 class="sec" id="video">Video</h2>
+  <div class="vids">
+    <figure><video src="assets/VideoDemo.mp4" autoplay muted loop playsinline controls></video><figcaption>Demonstrasi robot setelah dirakit (VideoDemo.mp4)</figcaption></figure>
+    <figure><video src="assets/RangkaianBreadboard.mp4" autoplay muted loop playsinline controls poster="assets/RangkaianBreadboard.png"></video><figcaption>Pengujian rangkaian pada breadboard (RangkaianBreadboard.mp4)</figcaption></figure>
+    <figure><video src="assets/TeaserProyek.mp4" autoplay muted loop playsinline controls></video><figcaption>Teaser proyek (TeaserProyek.mp4)</figcaption></figure>
+  </div>
+
+  <h2 class="sec" id="laporan">Laporan Lengkap</h2>
+  <div class="report">
+    <nav class="toc" id="toc"></nav>
+    <article id="md"><p class="note">Memuat README.md ...</p></article>
+  </div>
+</main>
+<script>
+function protectMath(src) {
+  const store = [];
+  const keep = (m, display) => { store.push({ m, display }); return '@@MATH' + (store.length - 1) + '@@'; };
+  src = src.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => keep(m, true));
+  src = src.replace(/\$([^\$\n]+?)\$/g, (_, m) => keep(m, false));
+  return { src, store };
+}
+
+function restoreMath(html, store) {
+  return html.replace(/@@MATH(\d+)@@/g, (_, i) => {
+    const { m, display } = store[+i];
+    try { return katex.renderToString(m, { displayMode: display, throwOnError: false }); }
+    catch (e) { return m; }
+  });
+}
+
+function slug(t) {
+  return t.toLowerCase().replace(/<[^>]+>/g, '').replace(/[^a-z0-9\s-]/g, '').trim().replace(/\s+/g, '-');
+}
+
+async function loadReport() {
+  const md = document.getElementById('md');
+  try {
+    const res = await fetch('README.md');
+    const text = await res.text();
+    const { src, store } = protectMath(text);
+    md.innerHTML = restoreMath(marked.parse(src), store);
+  } catch (e) {
+    md.innerHTML = '<p>README.md tidak dapat dimuat. Buka halaman ini melalui GitHub Pages atau server lokal.</p>';
+    return;
+  }
+  md.querySelectorAll('pre code.language-mermaid').forEach(c => {
+    const d = document.createElement('div');
+    d.className = 'mermaid';
+    d.textContent = c.textContent;
+    c.parentElement.replaceWith(d);
+  });
+  try { mermaid.initialize({ startOnLoad: false, theme: 'default' }); await mermaid.run({ querySelector: '#md .mermaid' }); } catch (e) {}
+  const toc = document.getElementById('toc');
+  const heads = md.querySelectorAll('h2, h3');
+  heads.forEach(h => {
+    if (!h.id) h.id = slug(h.textContent);
+    const a = document.createElement('a');
+    a.href = '#' + h.id;
+    a.textContent = h.textContent;
+    if (h.tagName === 'H3') a.className = 'l3';
+    toc.appendChild(a);
+  });
+  const links = [...toc.querySelectorAll('a')];
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) {
+      links.forEach(l => l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id));
+    }
+  }), { rootMargin: '0px 0px -75% 0px' });
+  heads.forEach(h => obs.observe(h));
+  md.querySelectorAll('a[href^="#"]').forEach(a => {
+    const t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+    if (!t) {
+      const want = a.getAttribute('href').slice(1);
+      const h = [...heads].find(x => slug(x.textContent) === want || x.id.startsWith(want.slice(0, 12)));
+      if (h) a.setAttribute('href', '#' + h.id);
+    }
+  });
+}
+loadReport();
+</script>
+</body>
+</html>

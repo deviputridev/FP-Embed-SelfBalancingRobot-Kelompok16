@@ -1,0 +1,6 @@
+{
+  "name": "Motor TT",
+  "author": "Kelompok 16",
+  "pins": ["M1", "M2"],
+  "controls": []
+}

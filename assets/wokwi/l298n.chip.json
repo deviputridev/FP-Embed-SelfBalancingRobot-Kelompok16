@@ -1,0 +1,6 @@
+{
+  "name": "L298N",
+  "author": "Kelompok 16",
+  "pins": ["12V", "GND", "5V", "OUT1", "OUT2", "OUT3", "OUT4", "", "ENB", "IN4", "IN3", "IN2", "IN1", "ENA"],
+  "controls": []
+}
