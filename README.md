@@ -665,21 +665,22 @@ Grafik diambil dari Serial Plotter Arduino IDE (115200 baud) dengan empat variab
 
 Pengujian dilakukan pada Sabtu, 12 Desember 2026, di area Bunker A108.
 
-| Percobaan | Capaian | Jarak tempuh (m) | Waktu tempuh (s) | Kecepatan rata rata (m/s) | Penyebab berhenti | Nilai lintasan |
-|---|---|---|---|---|---|---|
-| 1 | diisi | diisi | diisi | diisi | diisi | diisi |
-| 2 | diisi | diisi | diisi | diisi | diisi | diisi |
-| 3 | diisi | diisi | diisi | diisi | diisi | diisi |
+### Data Pengujian Bunker Challenge
 
-Data uji mandiri sebelum Bunker Challenge:
+| Percobaan | Capaian | Jarak tempuh (m) | Waktu tempuh (s) | Kecepatan rata-rata (m/s) | Penyebab berhenti | Nilai lintasan |
+|---|---|---|---|---|---|---|
+| 1 | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
+| 2 | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
+| 3 | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
+
+### Data Uji Mandiri Sebelum Bunker Challenge
 
 | Percobaan | Kondisi | Durasi berdiri (s) | Amplitudo osilasi (derajat) | Jarak maju (m) | Waktu (s) | Keterangan |
 |---|---|---|---|---|---|---|
-| 1 | Diam di lantai datar | diisi | diisi | | | |
-| 2 | Diam, didorong ringan | diisi | diisi | | | |
-| 3 | Maju dengan joystick | | | diisi | diisi | |
-| 4 | Maju dan belok | | | diisi | diisi | |
-
+| 1 | Diam di lantai datar | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
+| 2 | Diam, didorong ringan | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
+| 3 | Maju dengan joystick | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
+| 4 | Maju dan belok | Belum Uji | Belum Uji | Belum Uji | Belum Uji | Belum Uji |
 ---
 
 ## 7. Analisis Kendala dan Evaluasi
