@@ -660,7 +660,7 @@ Grafik diambil dari Serial Plotter Arduino IDE (115200 baud) dengan empat variab
 | Robot seimbang diam | <img src="assets/SerialPlotterRobotDiam.jpeg" alt="Serial Plotter diam" width="250"> |
 | Robot didorong pelan | <img src="assets/SerialPlotterRobotDidorong%20Pelan.jpeg" alt="Serial Plotter dorongan" width="250"> |
 | Robot maju dengan controller | <img src="assets/SerialPlotterRobotMajuPakaiController.jpeg" alt="Serial Plotter maju" width="250"> |
-| Robot maju dan belok | <img src="assets/SerialPlotterRobotMajuBelok.jpeg" alt="Serial Plotter maju belok" width="250"> |
+
 
 ### 6.4 Data Uji Bunker Challenge
 
