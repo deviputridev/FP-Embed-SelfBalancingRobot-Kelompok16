@@ -628,8 +628,6 @@ Perbedaan deadband sebesar 100 satuan PWM antara kedua motor menunjukkan variasi
 
 **Rangkaian uji breadboard.** Sebelum dipasang di chassis, seluruh modul diuji pada breadboard.
 
-![Rangkaian breadboard](assets/RangkaianBreadboard.png)
-
 Video pengujian breadboard: [assets/RangkaianBreadboard.mp4](assets/RangkaianBreadboard.mp4)
 
 ### 6.2 Hasil Simulasi Sebelum Uji Fisik
